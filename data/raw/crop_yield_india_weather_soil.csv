@@ -1,0 +1,41 @@
+state,district,season,crop,soil_type,year,rainfall_mm,temperature_c,humidity_percent,soil_ph,nitrogen,phosphorus,potassium,area_hectare,production_tons,yield_ton_per_hectare,latitude,longitude
+Maharashtra,Pune,Kharif,Soybean,Black,2021,760,27.8,68,6.7,74,29,31,102,314,3.08,18.5204,73.8567
+Maharashtra,Nagpur,Kharif,Cotton,Black,2021,820,29.4,66,7.4,72,28,36,118,347,2.94,21.1458,79.0882
+Maharashtra,Nashik,Rabi,Wheat,Loam,2021,610,21.3,58,7.0,88,35,33,121,448,3.70,19.9975,73.7898
+Maharashtra,Kolhapur,Kharif,Rice,Clay Loam,2021,1180,27.6,82,6.4,97,42,41,109,523,4.80,16.7050,74.2433
+Maharashtra,Amravati,Kharif,Tur,Medium Black,2021,690,28.9,61,7.2,68,26,29,97,258,2.66,20.9374,77.7796
+Punjab,Ludhiana,Rabi,Wheat,Loam,2021,640,20.8,56,7.1,91,36,34,126,474,3.76,30.9010,75.8573
+Punjab,Amritsar,Rabi,Wheat,Alluvial,2021,625,20.4,57,7.0,89,35,33,124,463,3.73,31.6340,74.8723
+Punjab,Patiala,Kharif,Rice,Clay,2021,980,27.9,75,6.5,95,41,39,113,505,4.47,30.3398,76.3869
+Haryana,Karnal,Rabi,Wheat,Loam,2021,605,20.7,55,7.0,90,35,33,123,455,3.70,29.6857,76.9905
+Haryana,Hisar,Kharif,Cotton,Sandy Loam,2021,570,30.2,52,7.6,70,27,35,110,307,2.79,29.1492,75.7217
+Karnataka,Belagavi,Kharif,Sugarcane,Alluvial,2021,1140,28.8,77,7.3,108,46,44,137,926,6.76,15.8497,74.4977
+Karnataka,Mysuru,Kharif,Maize,Red,2021,790,26.7,67,6.8,81,31,29,117,402,3.44,12.2958,76.6394
+Karnataka,Dharwad,Kharif,Millet,Red,2021,530,29.8,48,7.3,54,22,23,94,217,2.31,15.4589,75.0078
+Tamil Nadu,Erode,Kharif,Sugarcane,Clay Loam,2021,1085,30.1,75,7.2,109,47,43,139,944,6.79,11.3410,77.7172
+Tamil Nadu,Thanjavur,Kharif,Rice,Clay,2021,1245,28.1,84,6.3,101,45,42,112,556,4.96,10.7867,79.1378
+Tamil Nadu,Salem,Rabi,Maize,Red Loam,2021,690,27.5,64,6.7,79,30,28,114,385,3.38,11.6643,78.1460
+Uttar Pradesh,Meerut,Rabi,Wheat,Alluvial,2021,655,21.2,59,6.9,87,35,32,125,461,3.69,28.9845,77.7064
+Uttar Pradesh,Lucknow,Kharif,Rice,Alluvial,2021,1090,28.4,79,6.6,96,42,40,111,514,4.63,26.8467,80.9462
+Uttar Pradesh,Saharanpur,Kharif,Sugarcane,Alluvial,2021,1305,29.2,80,7.3,111,48,45,142,993,6.99,29.9680,77.5552
+Madhya Pradesh,Indore,Kharif,Soybean,Black,2021,715,27.0,63,6.8,73,28,30,100,301,3.01,22.7196,75.8577
+Madhya Pradesh,Bhopal,Rabi,Wheat,Loam,2021,600,21.5,56,7.1,85,34,32,122,436,3.57,23.2599,77.4126
+Madhya Pradesh,Jabalpur,Kharif,Rice,Clay Loam,2021,1030,27.8,74,6.5,93,40,38,108,486,4.50,23.1815,79.9864
+Rajasthan,Jaipur,Kharif,Millet,Sandy,2021,405,31.1,40,7.9,47,19,21,89,175,1.97,26.9124,75.7873
+Rajasthan,Kota,Kharif,Soybean,Loamy Sand,2021,500,29.0,50,7.5,64,24,27,98,246,2.51,25.2138,75.8648
+Rajasthan,Ganganagar,Rabi,Wheat,Alluvial,2021,430,22.4,47,7.6,71,28,30,116,355,3.06,29.9038,73.8772
+Bihar,Patna,Kharif,Rice,Silt Loam,2021,1120,27.7,80,6.4,94,41,39,110,502,4.56,25.5941,85.1376
+Bihar,Muzaffarpur,Rabi,Wheat,Loam,2021,660,20.9,58,6.8,86,34,32,122,441,3.61,26.1209,85.3647
+Bihar,Purnia,Kharif,Maize,Silt Loam,2021,845,25.9,71,6.7,80,31,28,119,413,3.47,25.7771,87.4753
+West Bengal,Hooghly,Kharif,Rice,Clay,2021,1285,27.6,85,6.2,99,45,41,113,552,4.88,22.9088,88.3967
+West Bengal,Darjeeling,Kharif,Maize,Loam,2021,910,22.1,78,6.5,77,30,27,105,336,3.20,27.0410,88.2663
+West Bengal,Murshidabad,Rabi,Wheat,Alluvial,2021,690,21.3,60,6.9,84,33,31,120,430,3.58,24.1759,88.2802
+Odisha,Cuttack,Kharif,Rice,Clay Loam,2021,1210,28.2,83,6.4,97,43,40,111,529,4.77,20.4625,85.8830
+Odisha,Sambalpur,Kharif,Maize,Red,2021,860,26.4,70,6.7,79,30,28,116,399,3.44,21.4669,83.9812
+Odisha,Balangir,Rabi,Millet,Red Sandy,2021,560,29.7,49,7.1,53,21,22,93,214,2.30,20.7074,83.4843
+Gujarat,Rajkot,Kharif,Cotton,Black,2021,680,30.4,58,7.7,74,28,37,119,352,2.96,22.3039,70.8022
+Gujarat,Anand,Kharif,Tobacco,Loam,2021,590,29.1,60,7.3,69,27,32,96,245,2.55,22.5645,72.9289
+Gujarat,Surat,Kharif,Rice,Clay Loam,2021,1040,28.7,79,6.6,92,40,38,108,470,4.35,21.1702,72.8311
+Chhattisgarh,Raipur,Kharif,Rice,Clay Loam,2021,1195,27.9,82,6.5,98,43,40,112,540,4.82,21.2514,81.6296
+Chhattisgarh,Bilaspur,Kharif,Maize,Sandy Loam,2021,820,26.2,68,6.8,81,31,29,118,407,3.45,22.0797,82.1409
+Chhattisgarh,Durg,Rabi,Wheat,Loam,2021,590,21.4,55,7.0,84,33,31,121,425,3.51,21.1904,81.2849

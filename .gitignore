@@ -1,0 +1,16 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Generated ML artifacts
+models/*.joblib
+outputs/
+
+# Frontend build artifacts
+frontend/node_modules/
+frontend/dist/
+
+# Duplicate nested project folder
+Crop Yield Prediction/
